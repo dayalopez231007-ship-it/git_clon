@@ -1,2 +1,1 @@
-Este archivo es para documentacion
-Otro cambio a la documentacion del clon
+Cambios a la documentacion en nueva_funcionalidad
